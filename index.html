@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Benjamin Lee Brown | Interactive IT Resume</title>
+    <meta
+      name="description"
+      content="Immersive three.js resume for Benjamin Lee Brown. Scroll to explore roles, skills, and certifications."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="scene" aria-hidden="true"></canvas>
+
+    <div class="ui">
+      <div class="ui-block">
+        <p class="eyebrow">Interactive IT Resume</p>
+        <h1>Benjamin Lee Brown</h1>
+        <p class="tagline">Systems Administrator | IT Operations | Automation</p>
+      </div>
+      <div class="ui-block ui-contact">
+        <span>Cell: 801-755-9804</span>
+        <span>benjaminleebrown93@gmail.com</span>
+        <span>hirebenbrown.com</span>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <span class="scroll-line"></span>
+      <span>to explore</span>
+    </div>
+
+    <div class="progress">
+      <span class="progress-label">Progress</span>
+      <div class="progress-track"><div class="progress-fill"></div></div>
+      <span class="progress-value" id="progress-value">00%</span>
+    </div>
+
+    <main class="track">
+      <section class="scene-section" data-color="#ff6b35">
+        <div class="content">
+          <span class="kicker">Work History</span>
+          <h2>Systems Administrator</h2>
+          <p class="sub">Aptive Environmental | Provo, UT</p>
+          <div class="chip-row">
+            <span class="chip">74 offices</span>
+            <span class="chip">4,000+ mailboxes</span>
+            <span class="chip">~$50k saved</span>
+          </div>
+          <p class="note">Google Workspace, Okta SSO, Unifi, Synology, DaVinci Resolve render ops.</p>
+        </div>
+        <span class="bg-title">SYSTEMS</span>
+      </section>
+
+      <section class="scene-section" data-color="#ff6b35">
+        <div class="content">
+          <span class="kicker">Work History</span>
+          <h2>Technical Support Analyst</h2>
+          <p class="sub">Aptive Environmental | Provo, UT</p>
+          <div class="chip-row">
+            <span class="chip">~100 tickets/week</span>
+            <span class="chip">700+ workstations</span>
+            <span class="chip">Exec support</span>
+          </div>
+          <p class="note">Device provisioning, knowledge base authoring, Apple + Windows fleet support.</p>
+        </div>
+        <span class="bg-title">SUPPORT</span>
+      </section>
+
+      <section class="scene-section" data-color="#ff6b35">
+        <div class="content">
+          <span class="kicker">Work History</span>
+          <h2>Scripting Software Specialist</h2>
+          <p class="sub">Slingshot | Orem, UT</p>
+          <div class="chip-row">
+            <span class="chip">25%+ ROI</span>
+            <span class="chip">250+ accounts</span>
+            <span class="chip">20+ clients</span>
+          </div>
+          <p class="note">Automation, KPI reporting, SaaS identity access, Five9 seat planning.</p>
+        </div>
+        <span class="bg-title">AUTOMATION</span>
+      </section>
+
+      <section class="scene-section" data-color="#2ec4b6">
+        <div class="content">
+          <span class="kicker">Skill Systems</span>
+          <h2>Cloud, Network, Endpoint</h2>
+          <p class="sub">Identity, infrastructure, and device orchestration.</p>
+          <div class="chip-row">
+            <span class="chip">Google Workspace</span>
+            <span class="chip">Okta SSO</span>
+            <span class="chip">Azure AD</span>
+            <span class="chip">Unifi + Meraki</span>
+            <span class="chip">MDM + Kandji</span>
+          </div>
+        </div>
+        <span class="bg-title">SYSTEMS</span>
+      </section>
+
+      <section class="scene-section" data-color="#2ec4b6">
+        <div class="content">
+          <span class="kicker">Skill Systems</span>
+          <h2>Automation & Collaboration</h2>
+          <p class="sub">Workflow design, scripting, and communication platforms.</p>
+          <div class="chip-row">
+            <span class="chip">PowerShell</span>
+            <span class="chip">Google Apps Script</span>
+            <span class="chip">Zoom + Webinars</span>
+            <span class="chip">VoIP + Five9</span>
+          </div>
+        </div>
+        <span class="bg-title">FLOW</span>
+      </section>
+
+      <section class="scene-section" data-color="#f9c74f">
+        <div class="content">
+          <span class="kicker">Certifications</span>
+          <h2>Five9 Administrator</h2>
+          <p class="sub">Outbound (Jun 2022) | Inbound (Oct 2020)</p>
+          <div class="chip-row">
+            <span class="chip">Campaign design</span>
+            <span class="chip">IVR routing</span>
+            <span class="chip">Reporting</span>
+          </div>
+        </div>
+        <span class="bg-title">CERTS</span>
+      </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
